@@ -1,4 +1,38 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "regions": ["fra1"]
+  "regions": [
+    "fra1"
+  ],
+  "redirects": [
+    {
+      "source": "/audit/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/scorecard/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/schedule/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/confirmed/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/demo/:path*",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
 }
